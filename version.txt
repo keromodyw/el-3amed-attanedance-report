@@ -1,7 +1,7 @@
-2.1
+2.3
 https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport.exe
-8a0f3e332f4e4d88a0bce127e1b7e382d09085bc551e324b55b5e980d96ff6fe
-win10-xmas https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport.exe 8a0f3e332f4e4d88a0bce127e1b7e382d09085bc551e324b55b5e980d96ff6fe
-win10 https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-classic.exe 5e819df461f1be33590572252909b3246bbb78c84f2bb71f8821f8e1f6d39c33
-win7-xmas https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-Win7.exe 25b2cae4e6dac090cc76eba89a6b4157e4ec2d55944dec62dbf345fe2a770496
-win7 https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-Win7-classic.exe 3ccffc17587fbb58e93b67f09fef42ffe17aeeb913b44f5ff43d569b5285444a
+127343e99d0d4578c58699d373b12792e32fc5664b2f78211a80845c55448778
+win10-xmas https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport.exe 127343e99d0d4578c58699d373b12792e32fc5664b2f78211a80845c55448778
+win10 https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-classic.exe 43350d963dbc6d99d08891e008ee5a64fc8559523e35da382db02eb8dc9ae8b1
+win7-xmas https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-Win7.exe cd635ed605a7431501e8c683dfd40dddae11ac7f19f1c7eaf7fb93d3e15648b9
+win7 https://raw.githubusercontent.com/keromodyw/el-3amed-attanedance-report/main/AttendanceReport-Win7-classic.exe 3e734d0605561a509d01a14f99301cae7aa3279348cf5d4042e1f9fa903806fa
